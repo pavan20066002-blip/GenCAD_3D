@@ -1,12 +1,13 @@
 {
-  "name": "3d-web-app",
+  "name": "gencad-3d",
   "version": "0.0.0",
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "vite --config client/vite.config.js client",
+    "build": "vite build --config client/vite.config.js client",
+    "preview": "vite preview --config client/vite.config.js client",
+    "server": "node server/server.js"
   },
   "devDependencies": {
     "vite": "^8.0.12"

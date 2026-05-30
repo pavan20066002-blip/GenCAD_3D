@@ -1,4 +1,7 @@
-const API_KEY = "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";
+import dotenv from 'dotenv';
+dotenv.config({ path: '../.env' });
+
+const API_KEY = process.env.NVIDIA_API_KEY;
 const API_URL = "https://ai.api.nvidia.com/v1/genai/microsoft/trellis";
 
 async function test() {

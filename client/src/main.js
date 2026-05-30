@@ -1,9 +1,6 @@
 import './style.css';
 import '@google/model-viewer';
 
-const API_KEY = import.meta.env.VITE_API_KEY;
-const API_URL = import.meta.env.VITE_API_URL;
-
 document.querySelector('#app').innerHTML = `
   <header class="app-header">
     <div class="logo">

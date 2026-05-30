@@ -5,8 +5,8 @@ import multer from 'multer';
 import dotenv from 'dotenv';
 import fs from 'fs';
 
-// Load variables from .env
-dotenv.config();
+// Load variables from .env (in project root)
+dotenv.config({ path: '../.env' });
 
 const app = express();
 app.use(cors());
@@ -15,7 +15,7 @@ app.use(express.json({ limit: '50mb' }));
 // Set up multer for temporary file storage
 const upload = multer({ dest: 'uploads/' });
 
-const API_KEY = process.env.VITE_API_KEY;
+const API_KEY = process.env.NVIDIA_API_KEY;
 const API_URL = "https://ai.api.nvidia.com/v1/genai/microsoft/trellis";
 const NVCF_ASSET_URL = "https://api.nvcf.nvidia.com/v2/nvcf/assets";
 

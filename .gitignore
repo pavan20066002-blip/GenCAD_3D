@@ -25,4 +25,4 @@ dist-ssr
 .env
 response.json
 src.zip
-uploads/
+server/uploads/
